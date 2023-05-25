@@ -1,1 +1,2 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com/?lines=Welcome+to+the+Sproutopia+wiki!)](https://git.io/typing-svg)
+# [![Typing SVG](https://readme-typing-svg.demolab.com/?lines=Welcome+to+the+Sproutopia+wiki!)](https://git.io/typing-svg)
+<p align="center"><img align="center" alt="GIF" src="https://github.com/chandula00/Sproutopia/blob/main/Logos/facebook_cover_photo_1.png"></p>
